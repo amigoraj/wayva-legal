@@ -1,0 +1,10 @@
+title: WAYVA Legal
+description: Privacy Policy and Terms of Service for WAYVA — solo travel companion app
+theme: jekyll-theme-minimal
+markdown: kramdown
+permalink: /:title
+
+# Hide README from the index
+exclude:
+  - README.md
+  - _config.yml
